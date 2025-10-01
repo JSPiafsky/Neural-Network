@@ -1,0 +1,34 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IPython / Jupyter
+.ipynb_checkpoints
+*.ipynb_checkpoints
+*.nbconvert.ipynb
+
+# macOS
+.DS_Store
+
+# Data and large files (we'll keep instructions in data/README.md)
+data/external/
+*.npz
+*.npy
+
+# virtualenvs
+.env
+.venv
+venv/
+
+# local config
+.vscode/
+.idea/
+
+# Pytest cache
+.pytest_cache/
+
+
+# Draft Files
+**draft-files
+**training-data
