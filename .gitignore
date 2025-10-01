@@ -11,11 +11,6 @@ __pycache__/
 # macOS
 .DS_Store
 
-# Data and large files (we'll keep instructions in data/README.md)
-data/external/
-*.npz
-*.npy
-
 # virtualenvs
 .env
 .venv
@@ -30,5 +25,5 @@ venv/
 
 
 # Draft Files
-**draft-files
-**training-data
+draft-files/
+training-data/

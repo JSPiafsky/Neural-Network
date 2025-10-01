@@ -1,0 +1,1 @@
+A pretty simple library for implementing neural networks I made as a side project. Implements basic neural networks and convolutional layers.
